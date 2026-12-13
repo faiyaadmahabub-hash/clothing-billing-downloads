@@ -3,34 +3,117 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="My Sales Book is an offline Android app for sales, dues, payments, and receipts.">
-  <title>My Sales Book</title>
+  <meta name="description" content="Download My Sales Book for Android. Record sales, track outstanding dues, and share receipts even when you work offline.">
+  <meta property="og:title" content="Download My Sales Book for Android">
+  <meta property="og:description" content="Record sales, track dues, and share receipts with My Sales Book.">
+  <meta property="og:url" content="https://faiyaadmahabub-hash.github.io/clothing-billing-downloads/">
+  <link rel="canonical" href="https://faiyaadmahabub-hash.github.io/clothing-billing-downloads/">
+  <title>Download My Sales Book for Android</title>
   <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="download.css">
+  <script src="download.js" defer></script>
 </head>
-<body>
+<body class="download-page">
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="./" aria-current="page">My Sales Book</a>
+    <div class="download-wrap header-inner">
+      <a class="brand download-brand" href="./" aria-current="page"><span class="app-mark" aria-hidden="true">M</span> My Sales Book</a>
       <nav aria-label="Site">
-        <a href="privacy.html">Privacy policy</a>
-        <a href="terms.html">Terms of use</a>
+        <a href="#install">Install help</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
     </div>
   </header>
-  <main class="wrap">
-    <section class="hero">
-      <h1>My Sales Book</h1>
-      <p class="lead">Record sales, track dues, and share receipts from your Android phone.</p>
-      <p>For shops, independent sellers, and service businesses. Save bills, collect payments, and find past sales even when your phone is offline.</p>
+  <main class="download-wrap">
+    <section class="download-hero" aria-labelledby="download-title">
+      <div class="hero-copy">
+        <h1 id="download-title">Track sales and dues. <span>Even offline.</span></h1>
+        <p class="hero-description">Save bills, collect payments, and send receipts from your Android phone with My Sales Book.</p>
+        <div class="download-actions">
+          <a class="download-button" href="https://github.com/faiyaadmahabub-hash/clothing-billing-downloads/releases/latest/download/clothing-billing.apk">Download for Android</a>
+          <button class="share-button" type="button" id="share-page" hidden>Share link</button>
+        </div>
+        <p class="download-requirements">Free download · Android 6 or later · Fingerprint setup required</p>
+        <p id="share-status" class="share-status" role="status"></p>
+        <div id="share-fallback" hidden>
+          <label for="share-url">Copy this download page link</label>
+          <input id="share-url" type="url" readonly>
+        </div>
+      </div>
+
+      <section class="app-preview" aria-labelledby="preview-title">
+        <div class="preview-toolbar">
+          <h2 id="preview-title">Try the app preview</h2>
+          <span>Sample data</span>
+        </div>
+        <div class="preview-device">
+          <div class="preview-brand">My Sales Book</div>
+          <div class="preview-tabs" role="tablist" aria-label="Sample app screens" hidden>
+            <button type="button" role="tab" id="tab-sale" aria-controls="sample-sale" aria-selected="true">New Sale</button>
+            <button type="button" role="tab" id="tab-team" aria-controls="sample-team" aria-selected="false" tabindex="-1">Team</button>
+            <button type="button" role="tab" id="tab-history" aria-controls="sample-history" aria-selected="false" tabindex="-1">History</button>
+          </div>
+          <section class="preview-screen" id="sample-sale" role="tabpanel" aria-labelledby="tab-sale" tabindex="0">
+            <h3>New Sale</h3>
+            <dl class="sample-summary">
+              <div><dt>Item</dt><dd>Classic linen shirt</dd></div>
+              <div><dt>Bill amount</dt><dd>৳1,200</dd></div>
+              <div><dt>Amount paid</dt><dd>৳800</dd></div>
+            </dl>
+            <div class="sample-total"><span>Balance due</span><strong>৳400</strong></div>
+          </section>
+          <section class="preview-screen" id="sample-team" role="tabpanel" aria-labelledby="tab-team" tabindex="0" hidden>
+            <h3>Team</h3>
+            <dl class="sample-summary">
+              <div><dt>Organization</dt><dd>Maple Street Shop</dd></div>
+              <div><dt>Staff member</dt><dd>Sam</dd></div>
+              <div><dt>Sales access</dt><dd>Their sales only</dd></div>
+            </dl>
+            <div class="sample-total"><span>Staff invitation</span><strong>Join by QR</strong></div>
+          </section>
+          <section class="preview-screen" id="sample-history" role="tabpanel" aria-labelledby="tab-history" tabindex="0" hidden>
+            <h3>Sales History</h3>
+            <dl class="sample-summary">
+              <div><dt>Bill B-0042</dt><dd>Classic linen shirt</dd></div>
+              <div><dt>Entered by</dt><dd>Sam</dd></div>
+              <div><dt>Bill amount</dt><dd>৳1,200</dd></div>
+            </dl>
+            <div class="sample-total"><span>Balance due</span><strong>৳400</strong></div>
+          </section>
+        </div>
+      </section>
     </section>
-    <section class="panel">
-      <h2>Optional Google Drive backup</h2>
-      <p>Keep an encrypted copy of your ledger in your own Google Drive. You can disconnect Drive in the app and keep billing offline.</p>
-      <a href="privacy.html">Read the privacy policy</a>
+
+    <section class="feature-row" aria-label="App features">
+      <div><h2>Track dues</h2><p>See the balance on each bill and record payments as they come in.</p></div>
+      <div><h2>Share receipts</h2><p>Download receipts or send them to customers through WhatsApp.</p></div>
+      <div><h2>Invite staff</h2><p>Share sales history over shop Wi-Fi with a QR invitation.</p></div>
+    </section>
+
+    <section class="install-help" id="install" aria-labelledby="install-title">
+      <div>
+        <h2 id="install-title">Install help</h2>
+        <p>Open this page on the Android phone where you want to use the app.</p>
+      </div>
+      <div class="install-questions">
+        <details>
+          <summary>How do I install the download?</summary>
+          <p>Tap <strong>Download for Android</strong>, open the downloaded APK, and follow Android’s installer prompts. If Android asks for permission to install apps from your browser, allow it for this installation. Open My Sales Book and follow the fingerprint setup.</p>
+        </details>
+        <details>
+          <summary>Can I start offline?</summary>
+          <p>Choose <strong>Continue offline</strong> during setup. Billing, dues, and sales history work without internet. Google Drive backup requires an authorized Google account and internet access.</p>
+        </details>
+        <details>
+          <summary>How do I get updates?</summary>
+          <p>Open <strong>Settings → Check for updates</strong> in My Sales Book. When an update is available, follow the prompts to download and install it.</p>
+        </details>
+      </div>
     </section>
   </main>
-  <footer class="wrap site-footer">
-    <a href="mailto:faiyaadtasin121@gmail.com">Contact app support</a>
+  <footer class="download-wrap site-footer download-footer">
+    <a href="mailto:faiyaadtasin121@gmail.com">Contact support</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms of use</a>
   </footer>
 </body>
 </html>
