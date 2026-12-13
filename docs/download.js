@@ -45,7 +45,7 @@ shareButton.addEventListener("click", async () => {
 
   if (navigator.share) {
     try {
-      await navigator.share({ title: "Download My Sales Book for Android", url: pageUrl });
+      await navigator.share({ title: "Download Hishab Nikash for Android", url: pageUrl });
       return;
     } catch (error) {
       if (error.name === "AbortError") return;
